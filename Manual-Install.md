@@ -12,7 +12,7 @@
 ##### Firefox
 
 1. Visit ``about:config``
-2. Set ``xpinstall.signatures.required`` to ``true``
+2. Set ``xpinstall.signatures.required`` to ``false``
 3. [Download](https://github.com/CumcordLoaders/Chrome/archive/refs/heads/mv2.zip) the extension
 4. Import the extension using the cog at the center-top of the page
 5. Toggle the extension on and off
