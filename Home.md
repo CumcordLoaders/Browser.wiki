@@ -1,1 +1,1 @@
-Welcome to the CumChrome wiki!
+Welcome to the CumLoad wiki!
